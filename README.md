@@ -1,6 +1,3 @@
-Here is the full, clean `README.md` content so you can copy it directly or save it to `~/portfolio_offline_ai_agent/README.md`.
-
-```markdown
 # Local Offline AI Agent (Documents, Reports & Writing Assistant)
 
 A private, local AI workflow that runs directly on your computer using **Ollama** (`llama3.1:8b`), **Tesseract OCR**, and a lightweight **Python** web interface (`http://127.0.0.1:8080`).
