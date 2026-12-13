@@ -1,0 +1,9 @@
+ollama
+pydantic
+pypdf
+pypdfium2
+python-docx
+pillow
+opencv-python
+numpy
+pytesseract
