@@ -73,6 +73,7 @@ pip install -r requirements.txt
 python -m py_compile local_doc_agent.py local_web_ui.py
 python -c "import local_doc_agent, local_web_ui; print('Imports OK! Model:', local_doc_agent.MODEL_NAME, 'DRY_RUN:', local_doc_agent.DRY_RUN)"
 
+---
 
 ## Step 4: How to Run the AI Agent Every Time
 
@@ -100,7 +101,6 @@ python local_web_ui.py
 ### 5. **Stop the Server When Finished:**
 * Click back into the Terminal window running `local_web_ui.py` and press `Control + C`.
 
-
 ---
 
 ## Safe Testing & Workspace Folders (`DRY_RUN = True`)
@@ -118,4 +118,4 @@ python local_web_ui.py
 * **Browser shows a model/connection error:** Open the **Ollama** app and run `ollama list` in Terminal to verify `llama3.1:8b` is available.
 * **Port 8080 already in use:** Another copy of `local_web_ui.py` is already running—open `http://127.0.0.1:8080` directly or close the previous Terminal window.
 
-- Marialie Enecio
+With love, Marialie Enecio
